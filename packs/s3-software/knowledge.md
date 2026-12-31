@@ -1,12 +1,25 @@
 # Ontwerpbesluiten, C4 en pipeline
 
-## Ontwerpbesluit (een per keuze)
-- **Vraag:** wat moet er gekozen worden?
-- **Opties:** minstens twee.
+## Besluitenlog
+Een bestand per keuze (`0001-database.md`). Een sjabloon:
+
+- **Onderzoeksvraag:** wat moet er gekozen worden, en waarom nu?
+- **Criteria:** vooraf vastgesteld, met wanneer iets "goed genoeg" is.
+- **Opties:** minstens twee, naast elkaar in een tabel tegen de criteria.
 - **Keuze en reden:** noem ook schaalbaarheid en veiligheid.
-- **Gevolg:** wat wordt moeilijker door deze keuze?
+- **Aannames en risico:** wat moet waar blijven, en wat doe je als het tegenvalt?
+- **Gevolgen en controle:** wat wordt moeilijker, en hoe toets je later of de keuze klopte?
 
 Typische vragen: welke database, ORM (EF Core of Dapper), monoliet of losse services, hoe wordt een gebruiker herkend.
+
+## Bewijstabel
+Verbind elke eis met een test en de uitkomst.
+
+| Eis (nummer) | Test | Datum en versie | Resultaat | Open punt |
+|--------------|------|-----------------|-----------|-----------|
+| | | | | |
+
+Noteer ook wat niet getest is. Een mislukte test met uitleg is ook bewijs.
 
 ## C4
 1. Context: het systeem, de gebruikers en externe systemen.
