@@ -26,6 +26,10 @@ De agents staan in `.claude/agents/` (Claude Code). In Cursor, Copilot of Codex:
 
 Maak `.claude/agents/<naam>.md` met `name` en `description` in de frontmatter, laat de agent eerst dit bestand en het juiste pack lezen, en zet hem in de tabel hierboven.
 
+## Werkwijze van de agents
+
+De agents remmen niet af: ze werken door zonder verplichte stops. Jij kiest en jij controleert; ze laten daarvoor hun aannames en open punten zien.
+
 ## Disclaimer
 
 Uitkomsten van packs en agents zijn een beeld van de **voortgang**. Het zijn geen harde eisen en geen beoordeling. Docenten beoordelen, op basis van het portfolio en het gesprek.
