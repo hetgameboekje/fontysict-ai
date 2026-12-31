@@ -55,8 +55,7 @@ The S2 SDE course assesses students on these 6 learning outcomes:
 
 ## Project Repositories
 
-The student's actual code lives in sibling repositories under:
-`C:\Users\tairc\Documents\codespace\fontys-projects\`
+The student's actual code lives in sibling repositories under `../`, the folder that contains this repository.
 
 ### Current S2 Projects
 

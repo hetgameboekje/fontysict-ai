@@ -2,7 +2,7 @@
 
 ## Context
 
-Read code standards from CLAUDE.md in the knowledge base at `C:\Users\tairc\Documents\codespace\fontys-projects\second-semester-canvas-course-contents\`.
+Read code standards from CLAUDE.md in this repository (paths are relative to its root).
 
 Also reference these knowledge base files:
 - resources/design/layered-architecture.md

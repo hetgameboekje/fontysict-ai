@@ -23,7 +23,7 @@ The student will describe an assignment or paste its description. You should:
 2. **Identify which learning outcomes** this assignment addresses
 3. **Break it down** into concrete, actionable steps
 4. **Flag any requirements** the student might overlook
-5. **Suggest which project repo** this work belongs in (check sibling folders under `C:\Users\tairc\Documents\codespace\fontys-projects\`)
+5. **Suggest which project repo** this work belongs in (check sibling folders under `../`, the folder that contains this repository)
 6. **Recommend** what portfolio evidence this assignment can produce
 
 Be practical and actionable. This is an HBO (applied sciences) program - focus on building working software, not academic theory. Use C# / ASP.NET examples where relevant.

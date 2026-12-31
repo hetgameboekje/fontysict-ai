@@ -2,7 +2,7 @@
 
 ## Context
 
-Read the course context from CLAUDE.md in the knowledge base at `C:\Users\tairc\Documents\codespace\fontys-projects\second-semester-canvas-course-contents\`.
+Read the course context from CLAUDE.md in this repository (paths are relative to its root).
 
 Search the knowledge base in these directories for relevant content:
 - resources/ (analysis, design, implementation, manage-and-control)

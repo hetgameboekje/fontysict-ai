@@ -2,7 +2,7 @@
 
 ## Context
 
-Read from the knowledge base at `C:\Users\tairc\Documents\codespace\fontys-projects\second-semester-canvas-course-contents\`:
+Read from this repository (paths are relative to its root):
 - CLAUDE.md
 - portfolio/review-iterations.md (date index: first review, iterations 1–3, final delivery)
 - portfolio/first-portfolio-review.md, portfolio/iteration-1.md, portfolio/iteration-2.md, portfolio/iteration-3.md, portfolio/final-delivery-assessment.md
@@ -23,7 +23,7 @@ Help the student plan their work for a portfolio review iteration.
 4. **Create a concrete plan** - specific deliverables broken into actionable tasks
 5. **Map deliverables to LOs** - ensure each planned piece of work demonstrates something assessable
 6. **Identify risks** - what might block progress? What dependencies exist?
-7. **Suggest project work** - which project repos under `C:\Users\tairc\Documents\codespace\fontys-projects\` should they focus on?
+7. **Suggest project work** - which project repos under `../`, the folder that contains this repository should they focus on?
 
 Keep the plan realistic for a student workload. Better to do fewer things well than many things poorly. Check the student's existing project repos to understand what work has already been done.
 
