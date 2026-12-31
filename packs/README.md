@@ -13,6 +13,9 @@ Een **pack** is de kennis voor een semester of richting. Een **agent** leest een
 | [progress-checker](../.claude/agents/progress-checker.md) | Vergelijkt een projectrepo met een pack en laat de voortgang zien |
 | [software-s3-coach](../.claude/agents/software-s3-coach.md) | Helpt met ontwerp, subsystemen, testen en pipeline |
 | [open-learning-coach](../.claude/agents/open-learning-coach.md) | Helpt een eigen leervraag, leerdoelen en bewijs te maken |
+| [architecture-coach](../.claude/agents/architecture-coach.md) | Beoordeelt en ontwerpt architectuur (monoliet, modulair, gelaagd, clean, microservices) |
+
+Begrippen voor beginners (class, framework, ORM, database, architectuurstijlen): [software-basics](../skills/software-development/software-basics.md).
 
 De agents staan in `.claude/agents/` (Claude Code). In Cursor, Copilot of Codex: vraag de tool om het agentbestand te lezen en te volgen.
 
