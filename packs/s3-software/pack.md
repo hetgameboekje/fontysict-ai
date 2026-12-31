@@ -17,6 +17,9 @@ Niveau 2 in het kort: een gestructureerde maar onvoorspelbare context, een gegev
 
 Daarnaast de HBO-i professional skills: toekomstgericht organiseren, onderzoekend vermogen, persoonlijk leiderschap en doelgericht interacteren.
 
+## Check
+[Software S3-check](check.md)
+
 ## Kennis
 - [Ontwerpbesluiten, C4 en pipeline](knowledge.md)
 - Basis uit S2: [lagen](../../resources/design/layered-architecture.md), [SOLID](../../skills/software-development/design/solid-in-practice.md), [unit testing](../../skills/software-development/implementation/unit-testing-practice.md), [DOT](../../skills/professional/dot-framework.md)
