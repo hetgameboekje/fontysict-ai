@@ -1,10 +1,28 @@
-# Fontys ICT S2 – Software Design & Engineering Knowledge Base
+# Fontys ICT Knowledge Base and Agents
 
-An AI-ready knowledge base for the second-semester Software Design & Engineering course at Fontys ICT. Course materials, assessment criteria, and learning resources are organized as markdown for reliable use by AI agents and students.
+An AI-ready knowledge base for Fontys ICT. It started with semester 2 Software Design & Engineering (S2, filled from Canvas) and is being extended to other semesters and directions.
 
-## Beyond semester 2
+## What is here
 
-Packs and agents for other semesters and directions: [packs/README.md](packs/README.md).
+| Part | Where | Status |
+|------|-------|--------|
+| S2 knowledge base | the folders described below | Filled |
+| Packs: knowledge per semester or direction | [packs/README.md](packs/README.md) | S2 filled, S3 Software first version (unofficial), others empty |
+| Agents: progress checker, S3 software coach, Open Learning coach | `.claude/agents/` | First version, not yet tried in practice |
+| Software S3 check, fill-in | [packs/s3-software/check.md](packs/s3-software/check.md) | First version |
+| Open Learning proposal (Dutch) | [docs/open-learning-idea.md](docs/open-learning-idea.md) | Not yet discussed with a coach |
+
+## Principles
+
+- The agents do not hold you back: no mandatory stops. You choose and you check.
+- Checks show **progress**. They are not hard requirements and not an assessment.
+
+## Plan
+
+1. Replace the unofficial S3 yardstick (HBO-i level 2) with the official S3 criteria.
+2. Try the agents and the S3 check on a real project and adjust them.
+3. Discuss the Open Learning proposal with a coach.
+4. Add packs for other directions (Infra, Cybersecurity, Embedded, Business/UX) when there is material.
 
 ## For Students
 
@@ -93,7 +111,7 @@ Open this repo in any of these tools and the AI will use the knowledge base. Cur
 ## For Teachers & Maintainers
 
 - **CLAUDE.md** is the main agent brief; update it when course structure or dates change.
-- **prd.md** documents the knowledge base requirements.
+- **docs/prd.md** documents the knowledge base requirements.
 - **raw-canvas-dump/** is not modified; it is the source archive.
 - After Canvas updates, re-export and re-run any extraction scripts to keep content in sync.
 
