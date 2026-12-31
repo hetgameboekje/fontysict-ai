@@ -2,7 +2,7 @@
 
 ## Context
 
-Read course context from these files in the knowledge base repository at `C:\Users\tairc\Documents\codespace\fontys-projects\second-semester-canvas-course-contents\`:
+Read course context from these files in this repository (paths are relative to its root):
 - CLAUDE.md
 - portfolio/portfolio-manual.md
 - portfolio/review-iterations.md (date index and links to iterations)
@@ -23,7 +23,7 @@ Help the student with their portfolio for the SDE course. You should:
 5. **Recommend concrete evidence** from their project repos that could strengthen the portfolio
 6. **Check reflection quality** - portfolio should show learning process, not just results
 
-The student's project repos are under: `C:\Users\tairc\Documents\codespace\fontys-projects\`
+The student's project repos are under: `../`, the folder that contains this repository
 
 If the student provides specific portfolio content, review it. Otherwise, ask what they have so far and guide them.
 

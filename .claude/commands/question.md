@@ -2,7 +2,7 @@
 
 ## Context
 
-Read the course context from **CLAUDE.md** in the knowledge base at `C:\Users\tairc\Documents\codespace\fontys-projects\second-semester-canvas-course-contents\`. Use it as the master navigation map.
+Read the course context from **CLAUDE.md** in this repository (paths are relative to its root). Use it as the master navigation map.
 
 This repository is the S2 SDE knowledge base. Search across all relevant directories to find the best answer:
 - **course-info/** – projects, assessment, schedule

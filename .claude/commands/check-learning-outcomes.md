@@ -2,7 +2,7 @@
 
 ## Context
 
-Read from the knowledge base at `C:\Users\tairc\Documents\codespace\fontys-projects\second-semester-canvas-course-contents\`:
+Read from this repository (paths are relative to its root):
 - CLAUDE.md
 - learning-outcomes/overview.md
 - learning-outcomes/detailed-criteria.md
@@ -12,7 +12,7 @@ Read from the knowledge base at `C:\Users\tairc\Documents\codespace\fontys-proje
 
 Analyze the student's current work across their project repositories and map it against the SDE learning outcomes.
 
-Project repos to check (under `C:\Users\tairc\Documents\codespace\fontys-projects\`):
+Project repos to check (under `../`, the folder that contains this repository):
 - Look for all directories that appear to be S2 projects (not S1 legacy repos)
 - The student will tell you which repos are current
 

@@ -55,8 +55,7 @@ The S2 SDE course assesses students on these 6 learning outcomes:
 
 ## Project Repositories
 
-The student's actual code lives in sibling repositories under:
-`C:\Users\tairc\Documents\codespace\fontys-projects\`
+The student's actual code lives in sibling repositories under `../`, the folder that contains this repository.
 
 ### Current S2 Projects
 
@@ -188,6 +187,7 @@ Use this mapping when students ask common questions:
 | **Planning / iterations** | `skills/professional/planning-iterations.md` |
 | **Feedback** | `skills/professional/feedback.md` |
 | **AI usage** | `extra/generative-ai-manifest.md` |
+| **S3 / other semesters, progress checks, agents** | `packs/README.md` |
 
 ## How to Use This Repo with Agents
 

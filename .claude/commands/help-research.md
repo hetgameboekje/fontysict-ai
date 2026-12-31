@@ -2,7 +2,7 @@
 
 ## Context
 
-Read from the knowledge base at `C:\Users\tairc\Documents\codespace\fontys-projects\second-semester-canvas-course-contents\`:
+Read from this repository (paths are relative to its root):
 - CLAUDE.md
 - skills/professional/dot-framework.md
 - skills/professional/research-document-template.md
