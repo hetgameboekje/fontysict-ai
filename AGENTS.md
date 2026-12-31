@@ -21,3 +21,7 @@ This repository is an **AI-ready knowledge base** for the Fontys ICT Semester 2 
 ## Project Context
 
 Student project repos live in sibling folders under `fontys-projects/`. Reference them when helping with implementation.
+
+## Beyond S2
+
+For S3 or other work, read [packs/README.md](packs/README.md) first. Progress reports are never a grade.

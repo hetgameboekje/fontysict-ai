@@ -188,6 +188,7 @@ Use this mapping when students ask common questions:
 | **Planning / iterations** | `skills/professional/planning-iterations.md` |
 | **Feedback** | `skills/professional/feedback.md` |
 | **AI usage** | `extra/generative-ai-manifest.md` |
+| **S3 / other semesters, progress checks, agents** | `packs/README.md` |
 
 ## How to Use This Repo with Agents
 

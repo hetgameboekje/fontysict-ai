@@ -2,6 +2,10 @@
 
 An AI-ready knowledge base for the second-semester Software Design & Engineering course at Fontys ICT. Course materials, assessment criteria, and learning resources are organized as markdown for reliable use by AI agents and students.
 
+## Beyond semester 2
+
+Packs and agents for other semesters and directions: [packs/README.md](packs/README.md).
+
 ## For Students
 
 ### What is this?
